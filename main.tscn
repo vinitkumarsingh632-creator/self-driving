@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://5kbc4pxjsyv6"]
+
+[ext_resource type="PackedScene" uid="uid://cxxabf7ea6ray" path="res://floor.tscn" id="1_ig7tw"]
+
+[node name="Node3D" type="Node3D" unique_id=894513172]
+
+[node name="Node3D" parent="." unique_id=2126244358 instance=ExtResource("1_ig7tw")]
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=615328781]
+transform = Transform3D(1, 0, 0, 0, 0.95376486, 0.30055377, 0, -0.30055377, 0.95376486, -0.002884388, 4.789212, 0)
+light_energy = 1.792
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=914072564]
+transform = Transform3D(-0.99344534, 0, -0.11430837, -0.013981878, 0.99249107, 0.12151543, 0.113450035, 0.12231718, -0.98598564, 0, 3.813572, -34.591118)

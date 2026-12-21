@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://bwp3csw5chqxq"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_04fkm"]
+size = Vector3(0.98828125, 0.9428711, 1.4055176)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_04fkm"]
+size = Vector3(0.5, 1, 50)
+
+[node name="wall" type="StaticBody3D" unique_id=238595336]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1902947639]
+transform = Transform3D(0.35852093, 0, 0, 0, 1.478716, 0, 0, 0, 52.56207, -0.21638274, 0.41806126, 0)
+mesh = SubResource("BoxMesh_04fkm")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=715068299]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.10923934, 0, 0)
+shape = SubResource("BoxShape3D_04fkm")

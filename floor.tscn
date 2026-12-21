@@ -1,0 +1,57 @@
+[gd_scene format=3 uid="uid://cxxabf7ea6ray"]
+
+[ext_resource type="PackedScene" uid="uid://bwp3csw5chqxq" path="res://wall.tscn" id="1_oj3tl"]
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_2uk1f"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_2uk1f"]
+size = Vector3(16, 1, 70)
+
+[sub_resource type="BoxMesh" id="BoxMesh_oj3tl"]
+size = Vector3(0.98828125, 0.9428711, 0.3713379)
+
+[sub_resource type="BoxMesh" id="BoxMesh_cgngl"]
+size = Vector3(0.98828125, 0.9428711, 0.30596924)
+
+[node name="Node3D" type="Node3D" unique_id=2126244358]
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=1096342763]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="StaticBody3D" unique_id=1941639651]
+transform = Transform3D(7.779921, 0, 0, 0, 3.1172583, 0, 0, 0, 33.453674, 0, 0, 0)
+mesh = SubResource("PlaneMesh_2uk1f")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=552596098]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.77405477, 0, -0.18530273)
+shape = SubResource("BoxShape3D_2uk1f")
+
+[node name="wall" parent="." unique_id=238595336 instance=ExtResource("1_oj3tl")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.6443577, 0, 0)
+
+[node name="MeshInstance3D" parent="wall" index="0" unique_id=1902947639]
+transform = Transform3D(0.35852093, 0, 0, 0, 1.478716, 0, 0, 0, 52.56207, -6.2222915, 0.6931529, -0.020438254)
+
+[node name="wall2" parent="." unique_id=1365287504 instance=ExtResource("1_oj3tl")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.2717428, 0, 0)
+
+[node name="MeshInstance3D" parent="wall2" index="0" unique_id=1902947639]
+transform = Transform3D(0.35852093, 0, 0, 0, 1.478716, 0, 0, 0, 52.56207, 5.0534325, 0.41806126, 0)
+
+[node name="wall3" parent="." unique_id=1611455140 instance=ExtResource("1_oj3tl")]
+transform = Transform3D(-0.053417563, 0, -0.9985723, 0, 1, 0, 0.9985723, 0, -0.053417563, -1.7984153, 0, 33.619053)
+
+[node name="MeshInstance3D" parent="wall3" index="0" unique_id=1902947639]
+transform = Transform3D(0.35852504, 0, 2.9087067e-05, 0, 1.478716, 0, -9.49949e-08, 0, 52.56294, -0.21638489, 0.41806126, -3.0580115)
+mesh = SubResource("BoxMesh_oj3tl")
+
+[node name="wall4" parent="." unique_id=1366950255 instance=ExtResource("1_oj3tl")]
+transform = Transform3D(-0.053417563, 0, -0.9985723, 0, 1, 0, 0.9985723, 0, -0.053417563, 1.7178319, 0, -32.112648)
+
+[node name="MeshInstance3D" parent="wall4" index="0" unique_id=1902947639]
+transform = Transform3D(0.35852304, 0, 2.6226044e-06, 0, 1.478716, 0, 1.1175871e-08, 0, 52.56234, -0.2163887, 0.41806126, 2.1895318)
+mesh = SubResource("BoxMesh_cgngl")
+
+[editable path="wall"]
+[editable path="wall2"]
+[editable path="wall3"]
+[editable path="wall4"]
