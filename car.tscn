@@ -1,18 +1,37 @@
 [gd_scene format=3 uid="uid://bycf42xn8r7em"]
 
 [sub_resource type="BoxMesh" id="BoxMesh_04fkm"]
-size = Vector3(1, 1, 1.9007568)
+size = Vector3(1, 0.52197266, 0.7786255)
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_04fkm"]
-size = Vector3(1, 1, 1.9082031)
+size = Vector3(1, 0.50146484, 0.77233887)
 
 [node name="car" type="CharacterBody3D" unique_id=697538424]
 collision_layer = 2
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1889055740]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.45037842)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.2697419, 0.110687256)
 mesh = SubResource("BoxMesh_04fkm")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1732622711]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.45410156)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.24926758, 0.11383057)
+shape = SubResource("BoxShape3D_04fkm")
+
+[node name="RayCast3D" type="RayCast3D" parent="." unique_id=420554478]
+transform = Transform3D(0.59051716, -0.08962664, -0.8020329, 0.05313993, 0.9959753, -0.072174035, 0.80527365, -1.7546153e-08, 0.5929032, 0, 0, 0)
+target_position = Vector3(0, 0, 10)
+
+[node name="RayCast3D2" type="RayCast3D" parent="." unique_id=41287906]
+transform = Transform3D(-0.005858252, 0.0875494, -0.99614304, 0.05679512, 0.9945812, 0.08707813, 0.99836886, -0.05606594, -0.0107988855, 0, -0.033104837, 0)
+target_position = Vector3(0, 0, 5)
+
+[node name="RayCast3D3" type="RayCast3D" parent="." unique_id=922903809]
+transform = Transform3D(-0.57683635, 0, -0.8168597, 0, 1, 0, 0.8168597, 0, -0.57683635, 0, 0, 0)
+target_position = Vector3(0, 0, 5)
+
+[node name="Area3D" type="Area3D" parent="." unique_id=1568981194]
+collision_layer = 2
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" unique_id=1618193581]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.24926758, 0.11383057)
 shape = SubResource("BoxShape3D_04fkm")
